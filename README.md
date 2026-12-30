@@ -29,9 +29,10 @@
 # 检查当前版本（若低于 0.178.0 务必先升级）
 codex --version
 
-# npm 或 Homebrew 升级
-npm install -g @openai/codex@latest
-# 或: brew upgrade codex
+# 原生独立安装包一键自升级（推荐）
+codex update
+# 若通过包管理器安装，也可使用 npm / Homebrew:
+# npm install -g @openai/codex@latest  或  brew upgrade codex
 ```
 
 ### 2. 先装好底座 Skills，再开口提需求
